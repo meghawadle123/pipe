@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { players } from './shared/consts/player';
 
 @Component({
   selector: 'app-root',
@@ -6,7 +7,7 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-
+selectedValue!:string;
   title: string = `Lorem ipsum dolor sit amet, consectetur adipiscing elit
 Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
@@ -19,4 +20,9 @@ course={
   price:199,
   releaseDate:new Date(2025,1,26)
 }
+
+playersArr=players;
+
+
+SearchValue!:string
 }

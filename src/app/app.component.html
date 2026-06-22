@@ -37,7 +37,7 @@
 
 
 
-
+////2
 <div class="container">
   <div class="row">
     <div class="col-12">
@@ -57,6 +57,131 @@
       <p class="alert alert-info">
         {{title|summary}}
       </p>
+    </div>
+  </div>
+</div>
+
+
+/////
+<!-- <div class="container">
+  <div class="row">
+    <div class="col-md-12">
+    <div class="row">
+      <div class="col-md-8">
+          <div class="form-group">
+        <input type="text" class="form-control" [(ngModel)]="SearchValue">
+      </div>
+      <div class="col-md-2">
+        <select name="" id="">
+          <option value="name">name</option>
+          <option value="country">country</option>
+
+        </select>
+      </div>
+      </div>
+    </div>
+    </div> -->
+
+
+    <!-- <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+
+          <div class="form-group">
+             <input type="text" class="form-control">
+          </div>
+          <table class="table table-bordered">
+         <thead>
+          <tr>
+            <th>sr No</th>
+            <th>Name</th>
+            <th>Team Name</th>
+            <th>Odi Runs</th>
+            <th>Test runs</th>
+            <th>Debute Year</th>
+          </tr>
+         </thead>
+
+         <tbody>
+          <tr *ngFor="let player of playersArr | filterPlayer :'ind';let i=index">
+            <td>{{i+1}}</td>
+            <td>{{player.name}}</td>
+            <td>{{player.team}}</td>
+            <td>{{player.odiRuns}}</td>
+            <td>{{player.testRuns}}</td>
+            <td>{{player.yearDebut}}</td>
+          </tr>
+         </tbody>
+      </table>
+        </div>
+      </div>
+    </div> -->
+  
+
+
+   <div class="container">
+  <div class="row">
+    <div class="col-md-12">
+
+      <div class="row">
+
+        <div class="col-md-8">
+
+          <div class="form-group">
+            <input 
+              type="text" 
+              class="form-control" 
+              [(ngModel)]="SearchValue">
+          </div>
+
+          <table class="table table-bordered">
+
+            <thead>
+              <tr>
+                <th>sr No</th>
+                <th>Name</th>
+                <th>Team Name</th>
+                <th>Odi Runs</th>
+                <th>Test runs</th>
+                <th>Debute Year</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr *ngFor="let player of (playersArr | filterPlayer:SearchValue:selectedValue); let i=index">
+
+                <td>{{i+1}}</td>
+                <td>{{player.name}}</td>
+                <td>{{player.team}}</td>
+                <td>{{player.odiRuns}}</td>
+                <td>{{player.testRuns}}</td>
+                <td>{{player.yearDebut}}</td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+        <div class="col-md-2">
+
+          <select class="form-control" [(ngModel)]="selectedValue">
+
+            <option value="name">name</option>
+            <option value="team">team</option>
+            <option value="odiRuns">odiRuns</option>
+            <option value="testRuns">testRuns</option>
+            <option value="yearDebut">yearDebut</option>
+
+          </select>
+
+        </div>
+
+      </div>
+
     </div>
   </div>
 </div>
